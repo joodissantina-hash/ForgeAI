@@ -1,0 +1,5 @@
+{
+  "name": "ForgeAI - App Generator",
+  "description": "Generate full-stack web applications from natural language requirements using AI agents.",
+  "requestFramePermissions": []
+}
